@@ -6,6 +6,7 @@ And you have to analyze the data. Wouldn't it be great to use standard programs 
 This project ist to build your own ODBC driver. All you have to do is: implement access to the data via a subclass of *CTable*.
 
 ## Requirements
+- lex/yacc (flex/bison)
 - Qt library
 - ORBACUS corba middleware (optional)
 - stdlib
